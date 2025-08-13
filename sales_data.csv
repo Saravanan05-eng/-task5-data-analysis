@@ -1,0 +1,7 @@
+Date,Region,Product,Quantity,Sales
+2025-01-01,North,Apples,120,300
+2025-01-01,South,Oranges,80,200
+2025-01-02,North,Bananas,150,375
+2025-01-02,South,Apples,200,500
+2025-01-03,East,Oranges,100,250
+2025-01-03,West,Bananas,90,225
